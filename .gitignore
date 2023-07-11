@@ -38,7 +38,6 @@ android/app/src/main/java/com/expensify/chat/generated/
 .cxx/
 
 # Vscode
-.vscode
 
 # node.js
 #
@@ -77,7 +76,6 @@ android/app/android-fastlane-json-key.json
 /vendor/bundle/
 
 # Local DEV config
-/.env
 
 # Storybook build files
 storybook-static
@@ -95,3 +93,7 @@ storybook-static
 # E2E test reports
 tests/e2e/results/
 .reassure
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
